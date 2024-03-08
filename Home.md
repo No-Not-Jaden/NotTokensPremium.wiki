@@ -5,5 +5,7 @@ This is still a WIP.
 Download the jar file from [spigot]() and place it in your plugins folder.
 ## Bungeecord/Velocity
 Download the jar file from the [releases](https://github.com/No-Not-Jaden/NotTokensPremium/releases) and place it in your proxy's plugin folder.
+## Used the Free Version of NotTokens?
+Don't worry! All config options and player data from the free version will adapt to this version even though it's a different plugin. Just remember to look in the NotTokensPremium folder instead of the NotTokens folder.
 
 
