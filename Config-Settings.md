@@ -9,7 +9,7 @@ Go to [this page](https://github.com/No-Not-Jaden/NotTokensPremium/wiki/Number-F
 Reward players for killing entities. Kill rewards are not part of the config.yml file.
 Go to [this page](https://github.com/No-Not-Jaden/NotTokensPremium/wiki/Kill-Rewards) for information about the kill rewards feature.
 ### Condense Spam
-The `condense-spam` option will stop too many token messages from being sent to players. This is the time in seconds between token messages. This is especially useful if you have [kill rewards]() set up, and people use mob grinders.
+The `condense-spam` option will stop too many token messages from being sent to players. This is the time in seconds between token messages. This is especially useful if you have [kill rewards](https://github.com/No-Not-Jaden/NotTokensPremium/wiki/Kill-Rewards) set up, and people use mob grinders.
 ```yaml
 # condense the tokens notifications to one message per given seconds
 # time in seconds (0 to disable)
